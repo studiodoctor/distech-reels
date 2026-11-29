@@ -499,5 +499,16 @@
    "linkedin"
   ],
   "status": "scheduled 09:00 SAST (IG 6b0a78e0d718580fbd658314, LI 6b0a78e4d7e53b12ebe4ae29); Facebook skipped: channel 6690fc80602872be45d043e3 not found in Buffer (404, retried once); distech.co.za not reachable from session, used known facts only"
+ },
+ {
+  "date": "2026-11-29",
+  "topic": "Service spotlight: mobile app development (Android, iOS, Flutter; built around your business, clear proposal first, talk to the builders)",
+  "hook": "Could a mobile app help your customers?",
+  "style": "bars/slide/left; minor_pent 90bpm marimba no drums",
+  "channels": [
+   "instagram",
+   "linkedin"
+  ],
+  "status": "scheduled 09:00 SAST (IG 6b0bca9064285fb3376cc9f7, LI 6b0bca926deb644351108d07); Facebook skipped: channel 6690fc80602872be45d043e3 not in Buffer channel list; distech.co.za not fetched, used known facts only"
  }
 ]
