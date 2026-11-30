@@ -510,5 +510,16 @@
    "linkedin"
   ],
   "status": "scheduled 09:00 SAST (IG 6b0bca9064285fb3376cc9f7, LI 6b0bca926deb644351108d07); Facebook skipped: channel 6690fc80602872be45d043e3 not in Buffer channel list; distech.co.za not fetched, used known facts only"
+ },
+ {
+  "date": "2026-11-30",
+  "topic": "Service spotlight: software modernisation (upgrade existing software, built around your business, clear proposal first, talk to the builders)",
+  "hook": "Is your old software costing you time?",
+  "style": "glow/wipe/center; dorian 96bpm pluck shaker",
+  "channels": [
+   "instagram",
+   "linkedin"
+  ],
+  "status": "scheduled 09:00 SAST (IG 6b0d1bf83e3c740122245f2c, LI 6b0d1bfa29c771e7201648a0); Facebook skipped: channel 6690fc80602872be45d043e3 not in Buffer channel list; distech.co.za not reachable from session (proxy 403), used known facts only"
  }
 ]
