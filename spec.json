@@ -1,6 +1,6 @@
-{"hook":"Can your software take payments and message customers?",
+{"hook":"How does a custom software project actually work?",
 "slides":[
-{"title":"Connect the tools you use","body":"API and system integrations link your software so data flows by itself."},
-{"title":"Payments and WhatsApp","body":"We build payment and WhatsApp integrations into your custom system."},
-{"title":"Clear proposal first","body":"Know the plan before any work begins, and talk to the builders."}],
-"cta":"Tell us your problem","handle":"distech.co.za"}
+{"title":"Tell us your problem","body":"Step one is simple: explain what slows your business down, in your own words."},
+{"title":"Define and propose","body":"We define the solution and send a clear proposal before any work begins."},
+{"title":"Build, launch, support","body":"We build and test, launch it, then keep supporting and improving it."}],
+"cta":"Start with your problem","handle":"distech.co.za"}
