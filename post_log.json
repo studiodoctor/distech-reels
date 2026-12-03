@@ -532,5 +532,16 @@
    "linkedin"
   ],
   "status": "scheduled 09:00 SAST (IG 6b0e6d7c10c83b182a9c61ac, LI 6b0e6d7eea667602cb95968c); Facebook skipped: channel 6690fc80602872be45d043e3 not in Buffer channel list; distech.co.za not fetched, used known facts only"
+ },
+ {
+  "date": "2026-12-03",
+  "topic": "Pain-point + service spotlight: custom business software (built around your business, talk to the builders, clear proposal first, from R20,000)",
+  "hook": "Still working around software that doesn't fit?",
+  "style": "dots/slide/left; minor_pent 90bpm pluck no drums",
+  "channels": [
+   "instagram",
+   "linkedin"
+  ],
+  "status": "scheduled 09:00 SAST (IG 6b111078d3dcc50e9521e4b2, LI 6b11107bf0f85dd52c62ee15); Facebook skipped: channel 6690fc80602872be45d043e3 not found in Buffer (404, retried once); distech.co.za not fetched, used known facts only; video hosted on branch claude/affectionate-bohr-spjo6x (not main)"
  }
 ]
