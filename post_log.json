@@ -540,9 +540,8 @@
   "style": "bars/wipe/center; dorian 96bpm bell shaker",
   "channels": [
    "instagram",
-   "facebook",
    "linkedin"
   ],
-  "status": "pending"
+  "status": "scheduled 09:00 SAST (IG 6b1261fdd629580522936a21, LI 6b126202cdf2d3a0413464f1); Facebook failed twice: channel 6690fc80602872be45d043e3 'Channel not found' (404)"
  }
 ]
