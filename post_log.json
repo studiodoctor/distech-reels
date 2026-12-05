@@ -542,6 +542,6 @@
    "instagram",
    "linkedin"
   ],
-  "status": "pending"
+  "status": "scheduled 09:00 SAST (IG 6b13b345791eaf0af25c1f55, LI 6b13b347a9e9f3efc00be485); Facebook skipped: channel 6690fc80602872be45d043e3 not in Buffer channel list; reel hosted on branch claude/affectionate-bohr-5e4hjf (not main); distech.co.za not fetched, used known facts only"
  }
 ]
