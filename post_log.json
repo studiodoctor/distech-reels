@@ -532,5 +532,16 @@
    "linkedin"
   ],
   "status": "scheduled 09:00 SAST (IG 6b0e6d7c10c83b182a9c61ac, LI 6b0e6d7eea667602cb95968c); Facebook skipped: channel 6690fc80602872be45d043e3 not in Buffer channel list; distech.co.za not fetched, used known facts only"
+ },
+ {
+  "date": "2026-12-06",
+  "topic": "Pain-point hook: scattered spreadsheets and manual admin -> one custom system built around your business, clear proposal first",
+  "hook": "Is your business held together by spreadsheets?",
+  "style": "rings/rise/left; major_pent 112bpm pluck soft drums",
+  "channels": [
+   "instagram",
+   "linkedin"
+  ],
+  "status": "pending"
  }
 ]
