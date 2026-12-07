@@ -543,5 +543,16 @@
    "linkedin"
   ],
   "status": "scheduled 09:00 SAST (IG 6b1504d06f7991d6c51d5339, LI 6b1504d2917a597feb967e78); Facebook skipped: channel 6690fc80602872be45d043e3 not in Buffer channel list; distech.co.za not reachable from sandbox (curl failed), used known facts only"
+ },
+ {
+  "date": "2026-12-07",
+  "topic": "Service spotlight: maintenance & support (support and improve after launch, talk to the builders)",
+  "hook": "What happens when your software needs a fix?",
+  "style": "stripes/slide/left; minor_pent 112bpm bell no drums",
+  "channels": [
+   "instagram",
+   "linkedin"
+  ],
+  "status": "pending"
  }
 ]
