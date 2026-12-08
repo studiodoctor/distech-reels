@@ -543,5 +543,16 @@
    "linkedin"
   ],
   "status": "scheduled 09:00 SAST (IG 6b1504d06f7991d6c51d5339, LI 6b1504d2917a597feb967e78); Facebook skipped: channel 6690fc80602872be45d043e3 not in Buffer channel list; distech.co.za not reachable from sandbox (curl failed), used known facts only"
+ },
+ {
+  "date": "2026-12-08",
+  "topic": "Automation tip: removing repeat data entry / admin (built around your process, clear proposal first, talk to the builders)",
+  "hook": "Is your team re-typing the same data every day?",
+  "style": "dots/wipe/center; dorian 108bpm marimba shaker",
+  "channels": [
+   "instagram",
+   "linkedin"
+  ],
+  "status": "scheduled 09:00 SAST (IG 6b17a7d3e9a01f6c1ca9a6be, LI 6b17a7d57206e7ff62103c81); Facebook skipped: channel 6690fc80602872be45d043e3 not in Buffer channel list; distech.co.za not fetched, used known facts only"
  }
 ]
