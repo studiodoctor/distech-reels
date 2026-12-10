@@ -565,5 +565,13 @@
    "linkedin"
   ],
   "status": "NOT POSTED: Buffer upload_asset denied (connector needs reconnect with additional permissions); reel hosted on GitHub"
+ },
+ {
+  "date": "2026-12-10",
+  "topic": "Portfolio case study: Book Me Now SA, Nexivo, Namak Indian Restaurant, Paayal Traders",
+  "hook": "Who is already building with Distech?",
+  "style": "glow/rise/left; major_pent 96bpm bell soft drums",
+  "channels": [],
+  "status": "NOT POSTED: Buffer upload_asset denied twice (connector needs reconnect with additional permissions); reel hosted on GitHub; Facebook channel not in Buffer"
  }
 ]
