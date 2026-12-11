@@ -573,5 +573,12 @@
   "style": "glow/rise/left; major_pent 96bpm bell soft drums",
   "channels": [],
   "status": "NOT POSTED: Buffer upload_asset denied twice (connector needs reconnect with additional permissions); reel hosted on GitHub; Facebook channel not in Buffer"
+ },
+ {
+  "date": "2026-12-11",
+  "topic": "FAQ myth-buster: does custom software take years? (small tool = few weeks, larger = few months, clear proposal first)",
+  "hook": "Does custom software take years to build?",
+  "channels": [],
+  "status": "NOT POSTED: Buffer upload_asset denied twice (connector needs reconnect with additional permissions); reel hosted on GitHub branch claude/affectionate-bohr-1pk9to; Facebook channel not in Buffer"
  }
 ]
