@@ -573,5 +573,16 @@
   "style": "glow/rise/left; major_pent 96bpm bell soft drums",
   "channels": [],
   "status": "NOT POSTED: Buffer upload_asset denied twice (connector needs reconnect with additional permissions); reel hosted on GitHub; Facebook channel not in Buffer"
+ },
+ {
+  "date": "2026-12-12",
+  "topic": "CRM/ERP spotlight: Distech CRM and ERP, built around your business (clear proposal first, talk to the builders)",
+  "hook": "Is your customer info scattered everywhere?",
+  "style": "stripes/wipe/center; dorian 102bpm pluck shaker",
+  "channels": [
+   "instagram",
+   "linkedin"
+  ],
+  "status": "LinkedIn 6b1cedfdeb81417f37f32b83 shareNow at 08:47 SAST (status sending; should have been scheduled for 09:00, my error); Instagram 6b1cee0ceb81417f37f32d7a scheduled 09:00 SAST; Facebook skipped: channel 6690fc80602872be45d043e3 not in Buffer channel list; upload_asset denied (permissions) so create_post used the raw GitHub URL directly; distech.co.za blocked by sandbox proxy, used known facts only"
  }
 ]
