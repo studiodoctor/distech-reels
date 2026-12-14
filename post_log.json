@@ -595,5 +595,16 @@
    "linkedin"
   ],
   "status": "scheduled 09:00 SAST (IG 6b1e3f65bee0e9daaec43804, LI 6b1e3f6acc218f1d978b7691); Facebook skipped: channel 6690fc80602872be45d043e3 not in Buffer channel list; upload_asset denied (permissions) so create_post used raw GitHub URL; distech.co.za not fetched, used known facts only"
+ },
+ {
+  "date": "2026-12-14",
+  "topic": "Service spotlight: maintenance & support (support and improve step after launch, talk to the builders)",
+  "hook": "Who looks after your software after launch?",
+  "style": "bars/rise/left; major_pent 90bpm marimba soft",
+  "channels": [
+   "instagram",
+   "linkedin"
+  ],
+  "status": "scheduled 09:00 SAST (IG 6b1f90f0cc218f1d97f07504, LI 6b1f90edbee0e9daae28bdb9); Facebook skipped: channel 6690fc80602872be45d043e3 not in Buffer channel list; upload_asset denied (permissions) so create_post used raw GitHub URL; distech.co.za unreachable from sandbox, used known facts only"
  }
 ]
