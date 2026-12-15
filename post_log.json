@@ -606,5 +606,13 @@
    "linkedin"
   ],
   "status": "scheduled 09:00 SAST (IG 6b1f90f0cc218f1d97f07504, LI 6b1f90edbee0e9daae28bdb9); Facebook skipped: channel 6690fc80602872be45d043e3 not in Buffer channel list; upload_asset denied (permissions) so create_post used raw GitHub URL; distech.co.za unreachable from sandbox, used known facts only"
+ },
+ {
+  "date": "2026-12-15",
+  "topic": "FAQ myth-buster: how long custom software takes (small tool a few weeks, larger system a few months, clear proposal first)",
+  "hook": "How long does custom software really take?",
+  "style": "glow/slide/left; minor_pent 90bpm pluck",
+  "channels": [],
+  "status": "pending"
  }
 ]
