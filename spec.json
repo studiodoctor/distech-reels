@@ -1,6 +1,6 @@
-{"hook":"Who looks after your software after launch?",
+{"hook":"How long does custom software really take?",
 "slides":[
-{"title":"Launch is not the end","body":"Every Distech project includes a support and improve step after launch."},
-{"title":"Keep it running","body":"Maintenance and support keeps your custom software working as your business grows."},
-{"title":"Talk to the builders","body":"Speak directly to the people who built your software."}],
+{"title":"Small tools: a few weeks","body":"A focused custom tool can be live in just a few weeks."},
+{"title":"Larger systems: a few months","body":"Bigger systems take a few months, built and tested step by step."},
+{"title":"A clear proposal first","body":"You get a clear proposal before any building starts."}],
 "cta":"Tell us your problem","handle":"distech.co.za"}
