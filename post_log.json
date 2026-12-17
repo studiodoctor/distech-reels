@@ -625,9 +625,8 @@
   "style": "stripes/fade/center; lydian 90bpm marimba soft",
   "channels": [
    "instagram",
-   "linkedin",
-   "facebook"
+   "linkedin"
   ],
-  "status": "pending"
+  "status": "scheduled 09:00 SAST (IG 6b238575df101201b0dbf54f, LI 6b2385787f34d5a51fdfae5e); Facebook failed twice: channel 6690fc80602872be45d043e3 not found (404); upload_asset needs reconnect so create_post used video url directly; distech.co.za not fetched, used known facts only"
  }
 ]
