@@ -639,5 +639,16 @@
    "linkedin"
   ],
   "status": "scheduled 09:00 SAST (IG 6b24d6f853ff05cb29096b98, LI 6b24d6ff53ff05cb29096d18); Facebook failed: channel 6690fc80602872be45d043e3 not in Buffer channel list (404; list_channels shows only LinkedIn x2 + Instagram); upload_asset needs reconnect so create_post used video url directly"
+ },
+ {
+  "date": "2026-12-19",
+  "topic": "Who we help: custom software isn't only for big companies (from R20,000, clear estimate, talk to the builders)",
+  "hook": "Is your business too small for custom software?",
+  "style": "bars/slide/left; minor_pent 84bpm bell no drums",
+  "channels": [
+   "instagram",
+   "linkedin"
+  ],
+  "status": "scheduled 09:00 SAST (IG 6b262864b69b913abba95a8e, LI 6b262867d0c4ec9f2a412a28); Facebook failed twice: channel 6690fc80602872be45d043e3 not found (404); upload_asset needs reconnect so create_post used video url directly; distech.co.za not fetched, used known facts only"
  }
 ]
