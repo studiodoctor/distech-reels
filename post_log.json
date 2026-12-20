@@ -650,5 +650,16 @@
    "linkedin"
   ],
   "status": "scheduled 09:00 SAST (IG 6b262864b69b913abba95a8e, LI 6b262867d0c4ec9f2a412a28); Facebook failed twice: channel 6690fc80602872be45d043e3 not found (404); upload_asset needs reconnect so create_post used video url directly; distech.co.za not fetched, used known facts only"
+ },
+ {
+  "date": "2026-12-20",
+  "topic": "Service spotlight: business automation (removing repetitive manual admin, built around your process, clear proposal first)",
+  "hook": "How many hours does manual admin eat each week?",
+  "style": "glow/wipe/center; dorian 112bpm marimba shaker",
+  "channels": [
+   "instagram",
+   "linkedin"
+  ],
+  "status": "scheduled 09:00 SAST (IG 6b2779ed425e7504c4881f36, LI 6b2779f0425e7504c488243a); Facebook failed twice: channel 6690fc80602872be45d043e3 not found (404); upload_asset needs reconnect so create_post used video url directly; distech.co.za not reachable (DNS), used known facts only"
  }
 ]
