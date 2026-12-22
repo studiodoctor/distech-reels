@@ -672,5 +672,13 @@
    "linkedin"
   ],
   "status": "scheduled 09:00 SAST (IG 6b28cb6e1ade8fa540eff159, LI 6b28cb70e5e3a1422b55f517); Facebook failed twice: channel 6690fc80602872be45d043e3 not found (404), not in list_channels; upload_asset needs reconnect so create_post used video url directly; distech.co.za not reachable (DNS), used known facts only"
+ },
+ {
+  "date": "2026-12-22",
+  "topic": "Service spotlight: software modernisation (upgrade existing software, built around your business, clear proposal first, talk to the builders)",
+  "hook": "Is your old software slowing your team down?",
+  "style": "stripes/rise/left; major_pent 102bpm bell soft drums",
+  "channels": [],
+  "status": "pending"
  }
 ]
