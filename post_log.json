@@ -683,5 +683,16 @@
    "linkedin"
   ],
   "status": "scheduled 09:00 SAST (IG 6b2a1d098ce2727aa12a335d, LI 6b2a1d0c63db521ce12c502b); Facebook failed twice: channel 6690fc80602872be45d043e3 not found (404); upload_asset needs reconnect so create_post used video url directly"
+ },
+ {
+  "date": "2026-12-23",
+  "topic": "Service spotlight: API & system integrations (connect existing systems; payment and WhatsApp integrations; clear proposal first)",
+  "hook": "Do your business systems talk to each other?",
+  "style": "dots/slide/left; minor_pent 112bpm marimba no drums",
+  "channels": [
+   "instagram",
+   "linkedin"
+  ],
+  "status": "scheduled 09:00 SAST (IG 6b2b6e720e2d6912ecdc8eda, LI 6b2b6e7826d3a0dbe5713560); Facebook failed twice: channel 6690fc80602872be45d043e3 not found (404), not in list_channels; upload_asset needs reconnect so create_post used video url directly; distech.co.za not fetched, used known facts only"
  }
 ]
