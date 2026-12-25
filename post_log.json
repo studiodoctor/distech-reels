@@ -705,5 +705,13 @@
    "linkedin"
   ],
   "status": "pending"
+ },
+ {
+  "date": "2026-12-25",
+  "topic": "CRM/ERP spotlight: Distech CRM vs ERP, tell us your problem",
+  "hook": "CRM or ERP: which does your business need?",
+  "style": "glow/fade/center; lydian 112bpm bell soft drums",
+  "channels": [],
+  "status": "NOT POSTED: Buffer upload_asset requires reconnect (permissions) and create_post rejects URLs as asset id; reel pushed to branch claude/affectionate-bohr-qrry2l"
  }
 ]
