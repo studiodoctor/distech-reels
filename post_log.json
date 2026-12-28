@@ -705,5 +705,17 @@
    "linkedin"
   ],
   "status": "pending"
+ },
+ {
+  "date": "2026-12-28",
+  "topic": "Portfolio case study: Book Me Now SA, Nexivo, Namak Indian Restaurant, Paayal Traders (names only; distech.co.za not reachable from session)",
+  "hook": "Wondering what Distech has actually built?",
+  "style": "dots/wipe/center; dorian 84bpm bell shaker",
+  "channels": [
+   "instagram",
+   "facebook",
+   "linkedin"
+  ],
+  "status": "NOT POSTED: Buffer upload_asset requires reconnect (permissions) and create_post rejects video without a Buffer asset id; reel pushed to GitHub branch claude/affectionate-bohr-k9eeos"
  }
 ]
