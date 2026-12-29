@@ -704,6 +704,17 @@
    "facebook",
    "linkedin"
   ],
-  "status": "pending"
+  "status": "unknown (left pending by earlier run)"
+ },
+ {
+  "date": "2026-12-29",
+  "topic": "Pain-point hook: spreadsheets -> custom software (clear proposal first, from around R20,000)",
+  "hook": "Still running your business on spreadsheets?",
+  "style": "bars/fade/center; lydian 90bpm marimba soft drums",
+  "channels": [
+   "instagram",
+   "linkedin"
+  ],
+  "status": "scheduled 09:00 SAST (IG 6b3357807ea0379e2220ab83, LI 6b33578628d8733306ed15e0); Facebook skipped: channel 6690fc80602872be45d043e3 not in list_channels (account has no Facebook channel); upload_asset needs reconnect so create_post used video url directly"
  }
 ]
