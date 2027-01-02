@@ -738,5 +738,16 @@
    "linkedin"
   ],
   "status": "scheduled 09:00 SAST (IG 6b374c031ce30ac4b7e17fee, LI 6b374c057dc5efb27314482d); Facebook skipped: no Facebook channel in list_channels; upload_asset needs reconnect so create_post used raw URL directly; distech.co.za unreachable from session so only known skill facts used"
+ },
+ {
+  "date": "2027-01-02",
+  "topic": "CRM/ERP spotlight: Distech CRM and ERP, built around your business (clear proposal first)",
+  "hook": "Who knows where every customer stands?",
+  "channels": [
+   "linkedin",
+   "instagram",
+   "facebook"
+  ],
+  "status": "pending"
  }
 ]
